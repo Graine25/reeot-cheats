@@ -5,7 +5,7 @@
 // difficulty change what it does. The cheat raises the damage in there, and the game does
 // the rest: a blocked hit still does nothing, and he falls as always.
 //
-// Cheats, a mod for reeot.
+// Cheats, a mod for EdgeOfTimeRecomp's 2.0 update.
 //--------------------------------------------------------------------------------------
 
 #include "cheats.h"

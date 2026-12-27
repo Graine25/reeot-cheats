@@ -3,7 +3,7 @@
 //
 // No QTE Fails, for the buttons that have to be hammered to open a door or to get free.
 //
-// Cheats, a mod for reeot.
+// Cheats, a mod for EdgeOfTimeRecomp's 2.0 update.
 //--------------------------------------------------------------------------------------
 
 #include "cheats.h"

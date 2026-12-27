@@ -3,7 +3,7 @@
 //
 // Infinite Health, Endless Ability, and the part of the Pick-Up Magnet that takes code.
 //
-// Cheats, a mod for reeot.
+// Cheats, a mod for EdgeOfTimeRecomp's 2.0 update.
 //--------------------------------------------------------------------------------------
 
 #include "cheats.h"

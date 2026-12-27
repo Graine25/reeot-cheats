@@ -59,7 +59,7 @@
 //      With a cheat off, all is as the player has earned it. So no cheat writes into the
 //      saved game. It only changes the answers that the game gets while the switch is on.
 //
-// Cheats, a mod for reeot.
+// Cheats, a mod for EdgeOfTimeRecomp's 2.0 update.
 //--------------------------------------------------------------------------------------
 
 #pragma once

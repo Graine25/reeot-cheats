@@ -4,7 +4,7 @@
 // Free Upgrades. The page for upgrades asks twice: whether the player has enough, and then
 // it takes the points.
 //
-// Cheats, a mod for reeot.
+// Cheats, a mod for EdgeOfTimeRecomp's 2.0 update.
 //--------------------------------------------------------------------------------------
 
 #include "cheats.h"

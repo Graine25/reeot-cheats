@@ -1,6 +1,6 @@
 # Cheats
 
-A mod for reeot, the PC version of *Spider-Man: Edge of Time*. Each cheat has its own switch in **Options > Mods**, and
+A mod for EdgeOfTimeRecomp's 2.0 update. Each cheat has its own switch in **Options > Mods**, and
 all are off at first.
 
 - Infinite Health
@@ -18,8 +18,6 @@ all are off at first.
 Put the folder `reeot_cheats` from the [latest release](../../releases/latest) into the folder `mods` of the game.
 
 ## Build
-
-Needs CMake, Ninja, a C++ compiler, LLVM and the source of reeot-ssse beside this folder, which is not public yet.
 
 ```powershell
 cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Release

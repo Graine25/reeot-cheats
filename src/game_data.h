@@ -10,7 +10,7 @@
 //              uint32_t marks = reeot::At<reeot::BigU32>(kPickUpMarks);
 //              reeot::At<reeot::BigU32>(kPickUpMarks) = marks | 1;
 //
-// Cheats, a mod for reeot.
+// Cheats, a mod for EdgeOfTimeRecomp's 2.0 update.
 //--------------------------------------------------------------------------------------
 
 #pragma once

@@ -13,7 +13,7 @@
 #
 #      When something is wrong, the page Options > Mods and the log say what and where.
 #
-# Cheats, a mod for reeot.
+# Cheats, a mod for EdgeOfTimeRecomp's 2.0 update.
 #---------------------------------------------------------------------------------------
 
 [mod]
@@ -22,8 +22,8 @@ id = "reeot_cheats"
 # What the player sees
 name = "Cheats"
 # Raise it with each release. The game offers an update when the one online is higher
-version = "1.0"
-author = "reeot"
+version = "1.0.1"
+author = "EdgeOfTimeRecomp"
 description = "Never die, never run dry, and everything unlocked. Each cheat has its own switch, and all of them work at once"
 # The interface of the game that the mod needs. 2.4 has [values] and <reeot/hero.hpp>
 api = "2.4"

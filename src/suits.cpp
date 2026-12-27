@@ -8,7 +8,7 @@
 // those may count that the player really has. So the cheat only answers while the page of
 // the suits asks.
 //
-// Cheats, a mod for reeot.
+// Cheats, a mod for EdgeOfTimeRecomp's 2.0 update.
 //--------------------------------------------------------------------------------------
 
 #include "cheats.h"

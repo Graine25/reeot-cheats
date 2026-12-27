@@ -6,7 +6,7 @@
 //
 // Pick-Up Magnet, Quick Paradox and Game Speed are not here: mod.toml uses them itself.
 //
-// Cheats, a mod for reeot.
+// Cheats, a mod for EdgeOfTimeRecomp's 2.0 update.
 //--------------------------------------------------------------------------------------
 
 #include "cheats.h"
