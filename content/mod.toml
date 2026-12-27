@@ -1,0 +1,80 @@
+# Cheats, each with a switch of its own. They write nothing into a saved game. What was bought or won
+# with them stays, of course.
+
+[mod]
+id = "reeot_cheats"
+name = "Cheats"
+version = "1.0"
+author = "reeot"
+description = "Never die, never run dry, and everything unlocked. Each cheat has its own switch, and all of them work at once"
+api = "2.4"
+kind = "gameplay"
+
+[code]
+logic = "reeot_cheats.wasm"
+
+[[setting]]
+name = "infinite_health"
+label = "Infinite Health"
+default = false
+help = "Hits take no health. He still staggers, and a fall into the depth still puts him back"
+
+[[setting]]
+name = "infinite_ability"
+label = "Endless Ability"
+default = false
+help = "The energy for Hyper Sense, Accelerated Vision and the special moves never goes down"
+
+[[setting]]
+name = "one_hit_kills"
+label = "One-Hit Kills"
+default = false
+help = "Every hit that hurts an enemy beats him. A boss loses all he has in this part of the fight. A blocked hit still does nothing"
+
+[[setting]]
+name = "easy_buttons"
+label = "No QTE Fails"
+default = false
+help = "When a button has to be hammered, to open a door or to get free, the bar fills by itself. You can't fail it any more"
+
+[[setting]]
+name = "free_upgrades"
+label = "Free Upgrades"
+default = false
+help = "Every upgrade costs nothing, and your points stay as they are. What needs a later part of the story still does"
+
+[[setting]]
+name = "all_suits"
+label = "All Suits"
+default = false
+help = "Wear any suit in Bonus Gallery > Alternate Suits. Off locks the ones you have not earned again, and they count for no achievement"
+
+[[setting]]
+name = "pickup_magnet"
+label = "Pick-Up Magnet"
+default = false
+help = "Orbs and health fly to him from 40 m away"
+
+[[setting]]
+name = "fast_paradox"
+label = "Quick Paradox"
+default = false
+help = "A few orbs are enough for a full time paradox. It begins with the next level"
+
+[[setting]]
+name = "game_speed"
+label = "Game Speed"
+default = 1.0
+min = 0.25
+max = 2.0
+step = 0.05
+unit = "x"
+help = "How fast the game goes, 1 is normal. Cutscenes keep their speed"
+
+[values]
+"game.speed" = { setting = "game_speed" }
+
+[tweaks]
+"pickup.radius" = { value = 40.0, needs = "pickup_magnet" }
+"pickup.radius_ability" = { value = 40.0, needs = "pickup_magnet" }
+"paradox.flux" = { value = 100, needs = "fast_paradox" }
