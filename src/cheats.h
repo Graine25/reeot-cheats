@@ -30,7 +30,7 @@
 //              name = "fast_runner"
 //              label = "Fast Runner"
 //              default = false
-//              help = "He runs twice as fast"
+//              help = "The Amazing Spider-Man runs twice as fast along ledges"
 //
 //      This line goes below the [tweaks] that is there already:
 //
