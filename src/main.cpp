@@ -2,15 +2,20 @@
 
 #include <cstdio>
 
-#include "mod_chunks.h"
+#include "Resource/RZBinaryData.h"
+
+using namespace PKChunkBuilders;
 
 int main(int argc, char** argv) try {
   const std::string code = argv[1];
 
   PKPackage pak = PKPackage();
-  pak.insert(ModChunks::Root());
-  pak.last().insert(ModChunks::File("reeot_cheats.wasm", code));
-  ModChunks::Link(pak);
+  pak.insert(PackageRoot(0, "reeot_cheats", "reeot_pack"));
+
+  Library(pak, Gen_BinaryDataLibrary)
+      .insert(RZBinaryData::FromFile(code, "reeot_cheats.wasm").Build());
+
+  Link(pak);
   pak.WriteToFile(argv[2], true);
   return 0;
 } catch (const std::exception& error) {

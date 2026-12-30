@@ -1,10 +1,10 @@
 [mod]
 id = "reeot_cheats"
 name = "Cheats"
-version = "1.1.0"
+version = "1.1.1"
 author = "EdgeOfTimeRecomp"
 description = "Never die, never run dry, and everything unlocked. Each cheat has its own switch, and all of them work at once"
-api = "2.4"
+api = "2.9"
 kind = "gameplay"
 
 [code]

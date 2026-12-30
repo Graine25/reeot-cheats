@@ -15,7 +15,7 @@ file(CONFIGURE OUTPUT "${manifest}" CONTENT "@text@\n" @ONLY)
 
 # The code of the mod -> reeot_cheats.pkz
 add_executable(cheats src/main.cpp)
-target_link_libraries(cheats PRIVATE reeot_mod_chunks)
+target_link_libraries(cheats PRIVATE pkzlib)
 
 reeot_add_mod(
   reeot_cheats
